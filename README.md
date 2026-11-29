@@ -275,10 +275,10 @@ If you use this code, please cite the original UFlow paper and the ReWaRD hypoth
   year      = {2020}
 }
 
-@article{hoel2023retinal,
-  title   = {Retinal Waves Enable Better, Faster Learning},
-  author  = {Hoel, Erik and others},
-  journal = {arXiv preprint arXiv:2311.17232},
-  year    = {2023}
+@inproceedings{cappell2023reward,
+      title={ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development}, 
+      author={Benjamin Cappell and Andreas Stoll and Williams Chukwudi Umah and Bernhard Egger},
+      year={2023},
+  booktitle={Proceedings of the Workshop on Unifying Representations in Neural Models (UniReps 2023) at NeurIPS 2023}
 }
 ```
