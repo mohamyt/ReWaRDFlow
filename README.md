@@ -2,55 +2,25 @@
 
 **Re**tinal **Wa**ves for Pre-Training Artificial Neural Networks Mimicking **R**eal Prenatal **D**evelopment in Optical **Flow**.
 
-This repository contains the full pipeline for testing the [ReWaRD hypothesis](https://arxiv.org/abs/2311.17232): that pre-training an unsupervised optical flow model on simulated retinal waves improves downstream performance on natural optical flow benchmarks.
+This repository contains the code for our study of retinal-wave pre-training for optical flow.
 
 Built on top of [UFlow](https://github.com/google-research/google-research/tree/master/uflow) (Jonschkowski et al., ECCV 2020), adapted for Python 3.12 and TensorFlow 2.18.
+
+If you use our code, please cite the following paper:
+```
+@inproceedings{taha2026rewardflow,
+  title     = {Learning Optical Flow from Retinal Waves},
+  author    = {Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
+  booktitle = {Proceedings of Workshop on Unifying Representations in Neural Models (UniReps) at NeurIPS 2026},
+  year      = {2026}
+}
+```
 
 ---
 
 ## Overview
 
 ![ReWaRDFlow pipeline for retinal wave generation, UFlow pre-training, fine-tuning, and evaluation](figures/pipeline.png)
-
----
-
-## Repository structure
-
-```
-├── pre-training/
-│   ├── uflow/                          # UFlow source package
-│   ├── setup_rwave_dataset.slurm       # Convert PNG scenes → TFRecords
-│   ├── pretrain.slurm                  # Run pre-training
-│   ├── infer_sintel_supervisor.py      # Sintel inference strips
-│   ├── infer_rwave_consecutive.py      # Retinal wave inference strips
-│   ├── rwave_like.gin                  # Pre-training gin config
-│   ├── environment.yml
-│   └── README.md
-│
-├── fine-tuning/
-│   ├── uflow/                          # UFlow source package
-│   ├── data_conversion/                # Raw dataset → TFRecord scripts
-│   ├── setup_sintel.slurm
-│   ├── setup_chairs.slurm
-│   ├── setup_kitti_train.slurm
-│   ├── setup_kitti2015_eval.slurm
-│   ├── create_de_subsets.slurm         # Build data-efficiency subsets
-│   ├── create_de_subsets.py
-│   ├── finetune_sintel.slurm
-│   ├── finetune_chairs.slurm
-│   ├── finetune_kitti.slurm
-│   ├── eval_model.slurm                # Evaluate checkpoint → CSV
-│   ├── eval_model.py
-│   ├── save_final_milestone.py         # Preserve final checkpoint as milestone
-│   ├── infer_sintel_supervisor.py
-│   ├── infer_chairs.py
-│   ├── infer_kitti2.py
-│   ├── standard.gin
-│   ├── environment.yml
-│   └── README.md
-│
-└── retinal-wave-simulator/             # C++ retinal wave simulator
-```
 
 ---
 
