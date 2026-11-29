@@ -1,3 +1,6 @@
 *.dat
+*.o
+*.class
+/gen
 /images
 /images/*

@@ -7,7 +7,7 @@ Unsupervised optical flow pre-training on retinal wave image sequences.
 The `uflow/` package is adapted from the UFlow codebase by Google Research:
 
 > **Repository:** https://github.com/google-research/google-research/tree/master/uflow  
-> **Paper:** Jonschkowski et al., "What Matters in Unsupervised Optical Flow", NeurIPS 2020  
+> **Paper:** Jonschkowski et al., "What Matters in Unsupervised Optical Flow", ECCV 2020  
 > **License:** Apache 2.0
 
 See `../ATTRIBUTION.md` for a full description of modifications made.

@@ -12,6 +12,8 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+# ReWaRDFlow adapted this distribution of UFlow. This copy carries a
+# redistribution notice. See ATTRIBUTION.md for the project changes.
 
 # pylint:disable=g-docstring-has-escape
 """Produces videos of flow predictions.

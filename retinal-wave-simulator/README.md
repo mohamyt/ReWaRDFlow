@@ -1,5 +1,9 @@
 # Retinal Wave Simulator
 
+For the software, cite [Cappell's archived simulator](https://doi.org/10.5281/zenodo.8150777).
+For the original model, cite [Godfrey and Swindale (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2098868/).
+See [LICENSE](LICENSE) for the GPLv3 text.
+
 **Source:** https://github.com/BennyCa/Retinal-Wave-Simulator  
 **Author:** Benjamin Cappell (2023), based on the model by Keith Godfrey (Godfrey & Swindale)
 

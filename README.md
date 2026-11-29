@@ -4,7 +4,7 @@
 
 This repository contains the full pipeline for testing the [ReWaRD hypothesis](https://arxiv.org/abs/2311.17232): that pre-training an unsupervised optical flow model on simulated retinal waves improves downstream performance on natural optical flow benchmarks.
 
-Built on top of [UFlow](https://github.com/google-research/google-research/tree/master/uflow) (Jonschkowski et al., NeurIPS 2020), adapted for Python 3.12 and TensorFlow 2.18.
+Built on top of [UFlow](https://github.com/google-research/google-research/tree/master/uflow) (Jonschkowski et al., ECCV 2020), adapted for Python 3.12 and TensorFlow 2.18.
 
 ---
 
@@ -252,20 +252,27 @@ Training saves a regular checkpoint every `epoch_length` steps (default 1 000), 
 
 ## Attribution
 
-The `uflow/` package in both `pre-training/` and `fine-tuning/` is adapted from:
+The UFlow packages and dataset conversion scripts are adapted from:
 
 > **UFlow** — Google Research  
 > <https://github.com/google-research/google-research/tree/master/uflow>  
-> Jonschkowski et al., "What Matters in Unsupervised Optical Flow", NeurIPS 2020  
-> License: Apache 2.0
+> Jonschkowski et al., "What Matters in Unsupervised Optical Flow", ECCV 2020  
+> License: [Apache 2.0](LICENSES/Apache-2.0.txt)
 
-See [`ATTRIBUTION.md`](ATTRIBUTION.md) for a full list of modifications made for Python 3.12 / TensorFlow 2.18 compatibility.
+The original ReWaRDFlow code is available under the [MIT License](LICENSE).
+The [retinal wave simulator](retinal-wave-simulator/) comes from
+[Benjamin Cappell's repository](https://github.com/BennyCa/Retinal-Wave-Simulator)
+and includes its [GPLv3 license](retinal-wave-simulator/LICENSE).
+See [ATTRIBUTION.md](ATTRIBUTION.md) for component scope and UFlow modifications.
 
 ---
 
 ## Citation
 
-If you use this code, please cite the original UFlow paper and the ReWaRD hypothesis paper:
+Cite UFlow for the optical flow implementation and ReWaRD for the pre-training
+hypothesis. Cite [Cappell's simulator archive](https://doi.org/10.5281/zenodo.8150777)
+for the simulator and [Godfrey and Swindale (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2098868/)
+for the retinal wave model.
 
 ```bibtex
 @inproceedings{jonschkowski2020matters,
@@ -275,10 +282,15 @@ If you use this code, please cite the original UFlow paper and the ReWaRD hypoth
   year      = {2020}
 }
 
-@inproceedings{cappell2023reward,
-      title={ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development}, 
-      author={Benjamin Cappell and Andreas Stoll and Williams Chukwudi Umah and Bernhard Egger},
-      year={2023},
-  booktitle={Proceedings of the Workshop on Unifying Representations in Neural Models (UniReps 2023) at NeurIPS 2023}
+@inproceedings{pmlr-v243-cappell24a,
+  title     = {ReWa{RD}: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development},
+  author    = {Cappell, Benjamin and Stoll, Andreas and Umah, Chukwudi Williams and Egger, Bernhard},
+  booktitle = {Proceedings of UniReps: the First Workshop on Unifying Representations in Neural Models},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {243},
+  pages     = {76--86},
+  year      = {2024},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v243/cappell24a.html}
 }
 ```
