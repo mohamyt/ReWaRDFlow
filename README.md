@@ -119,7 +119,8 @@ To run experiments with fractions of the training data (1 / 2 / 5 / 10 / 25 / 50
 sbatch fine-tuning/create_de_subsets.slurm
 ```
 
-This writes subset TFRecord files (e.g. `de_tfrecords/sintel/5pct/`) that can be passed directly to `--train_on`. Do **not** use `--data_fraction` — it causes all fractions to sample ~94% of the data due to the shuffle-repeat interaction.
+This writes subset TFRecord files (e.g. `de_tfrecords/sintel/5pct/`) that can be passed directly to `--train_on`. Do **not** use `--data_fraction`
+IMPORTANT: it causes all fractions to sample ~94% of the data due to the shuffle-repeat interaction, so it is best not to use this method and split the image pairs manually in the same format as the retinal waves dataset (subdirectories named 0, 1, ... with consecutive images in each of the subdirectories), and use the same TFRecord conversion method for a retinal wave dataset regardless of whether it is Sintel, FlyingChairs, KITTI, RWave, or another custom dataset.
 
 ### 3. Fine-tune
 
