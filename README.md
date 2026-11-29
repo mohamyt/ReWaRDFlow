@@ -10,34 +10,7 @@ Built on top of [UFlow](https://github.com/google-research/google-research/tree/
 
 ## Overview
 
-```
-                ┌─────────────────────┐
-                │  Retinal Wave Sim   │  ← retinal-wave-simulator/
-                │  (C++, generates    │
-                │   PNG sequences)    │
-                └────────┬────────────┘
-                         │ scenes.zip
-                         ▼
-                ┌─────────────────────┐
-                │  Pre-training       │  ← pre-training/
-                │  (UFlow, unsup.,    │
-                │   ~300k steps)      │
-                └────────┬────────────┘
-                         │ checkpoint
-                         ▼
-                ┌─────────────────────┐
-                │  Fine-tuning        │  ← fine-tuning/
-                │  Sintel / Chairs /  │
-                │  KITTI (300k steps) │
-                └────────┬────────────┘
-                         │
-                         ▼
-                ┌─────────────────────┐
-                │  Evaluation         │
-                │  EPE / FL metrics   │
-                │  → CSV              │
-                └─────────────────────┘
-```
+![ReWaRDFlow pipeline for retinal wave generation, UFlow pre-training, fine-tuning, and evaluation](figures/pipeline.png)
 
 ---
 
