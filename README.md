@@ -28,9 +28,9 @@ If you use our code, please cite the following paper:
 
 ## Requirements
 
-- SLURM cluster with GPU nodes
+- This repository was developed for use with a SLURM cluster with GPU nodes
 - `module load python/3.12-conda` (or equivalent Python 3.12 + conda environment)
-- ~50 GB storage (datasets + checkpoints)
+- ~800 GB of storage recommended (datasets + TFRecord conversion of the datasets + checkpoints)
 - TensorFlow 2.18 (installed via the conda environment — do **not** pip-install it separately)
 
 ### Environment setup (login node only)
