@@ -1,6 +1,6 @@
-# UReWaRD
+# ReWaRDFlow
 
-**U**nsupervised optical flow pre-training on **Re**tinal **Wa**ve sequences with **R**etinal **D**evelopment.
+**Re**tinal **Wa**ves for Pre-Training Artificial Neural Networks Mimicking **R**eal Prenatal **D**evelopment in Optical **Flow**.
 
 This repository contains the full pipeline for testing the [ReWaRD hypothesis](https://arxiv.org/abs/2311.17232): that pre-training an unsupervised optical flow model on simulated retinal waves improves downstream performance on natural optical flow benchmarks.
 
