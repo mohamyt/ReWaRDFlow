@@ -225,15 +225,10 @@ for the retinal wave model.
   year      = {2020}
 }
 
-@inproceedings{pmlr-v243-cappell24a,
-  title     = {ReWa{RD}: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development},
-  author    = {Cappell, Benjamin and Stoll, Andreas and Umah, Chukwudi Williams and Egger, Bernhard},
-  booktitle = {Proceedings of UniReps: the First Workshop on Unifying Representations in Neural Models},
-  series    = {Proceedings of Machine Learning Research},
-  volume    = {243},
-  pages     = {76--86},
-  year      = {2024},
-  publisher = {PMLR},
-  url       = {https://proceedings.mlr.press/v243/cappell24a.html}
+@inproceedings{cappell2023reward,
+      title={ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development}, 
+      author={Benjamin Cappell and Andreas Stoll and Williams Chukwudi Umah and Bernhard Egger},
+      year={2023},
+  booktitle={Proceedings of the Workshop on Unifying Representations in Neural Models (UniReps 2023) at NeurIPS 2023}
 }
 ```
