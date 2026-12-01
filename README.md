@@ -217,6 +217,7 @@ for the retinal wave model.
   booktitle = {Proceedings of Workshop on Unifying Representations in Neural Models (UniReps) at NeurIPS 2026},
   year      = {2026}
 }
+
 @inproceedings{jonschkowski2020matters,
   title     = {What Matters in Unsupervised Optical Flow},
   author    = {Jonschkowski, Rico and Stone, Austin and Barron, Jonathan T and Gordon, Ariel and Konolige, Kurt and Angelova, Anelia},
