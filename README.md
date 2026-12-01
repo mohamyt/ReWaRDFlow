@@ -8,16 +8,6 @@ In Learning Optical Flow from Retinal Waves, we study whether simulated retinal 
 
 Built on top of [UFlow](https://github.com/google-research/google-research/tree/master/uflow) (Jonschkowski et al., ECCV 2020), adapted for Python 3.12 and TensorFlow 2.18.
 
-If you use our code, please cite the following paper:
-```
-@inproceedings{taha2026rewardflow,
-  title     = {Learning Optical Flow from Retinal Waves},
-  author    = {Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
-  booktitle = {Proceedings of Workshop on Unifying Representations in Neural Models (UniReps) at NeurIPS 2026},
-  year      = {2026}
-}
-```
-
 ---
 
 ## Overview
@@ -221,6 +211,12 @@ for the simulator and [Godfrey and Swindale (2007)](https://pmc.ncbi.nlm.nih.gov
 for the retinal wave model.
 
 ```bibtex
+@inproceedings{taha2026rewardflow,
+  title     = {Learning Optical Flow from Retinal Waves},
+  author    = {Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
+  booktitle = {Proceedings of Workshop on Unifying Representations in Neural Models (UniReps) at NeurIPS 2026},
+  year      = {2026}
+}
 @inproceedings{jonschkowski2020matters,
   title     = {What Matters in Unsupervised Optical Flow},
   author    = {Jonschkowski, Rico and Stone, Austin and Barron, Jonathan T and Gordon, Ariel and Konolige, Kurt and Angelova, Anelia},
