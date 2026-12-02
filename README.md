@@ -215,24 +215,24 @@ for the retinal wave model.
 
 ```bibtex
 @inproceedings{Taha2026rwave,
-title={Learning Optical Flow from Retinal Waves},
-author={Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
-booktitle={UniReps: 4th Edition of the Workshop on Unifying Representations in Neural Models},
-year={2026},
-url={https://openreview.net/forum?id=bKYl7QRdd2}
+    title={Learning Optical Flow from Retinal Waves},
+    author={Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
+    booktitle={UniReps: 4th Edition of the Workshop on Unifying Representations in Neural Models},
+    year={2026},
+    url={https://openreview.net/forum?id=bKYl7QRdd2}
 }
 
 @inproceedings{jonschkowski2020matters,
-  title     = {What Matters in Unsupervised Optical Flow},
-  author    = {Jonschkowski, Rico and Stone, Austin and Barron, Jonathan T and Gordon, Ariel and Konolige, Kurt and Angelova, Anelia},
-  booktitle = {European Conference on Computer Vision (ECCV)},
-  year      = {2020}
+    title     = {What Matters in Unsupervised Optical Flow},
+    author    = {Jonschkowski, Rico and Stone, Austin and Barron, Jonathan T and Gordon, Ariel and Konolige, Kurt and Angelova, Anelia},
+    booktitle = {European Conference on Computer Vision (ECCV)},
+    year      = {2020}
 }
 
 @inproceedings{cappell2023reward,
-      title={ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development}, 
-      author={Benjamin Cappell and Andreas Stoll and Williams Chukwudi Umah and Bernhard Egger},
-      year={2023},
-  booktitle={Proceedings of the Workshop on Unifying Representations in Neural Models (UniReps 2023) at NeurIPS 2023}
+    title={ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development}, 
+    author={Benjamin Cappell and Andreas Stoll and Williams Chukwudi Umah and Bernhard Egger},
+    year={2023},
+    booktitle={Proceedings of the Workshop on Unifying Representations in Neural Models (UniReps 2023) at NeurIPS 2023}
 }
 ```
