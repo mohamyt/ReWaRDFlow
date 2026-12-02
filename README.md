@@ -170,6 +170,9 @@ conda run -p $ENV python fine-tuning/infer_kitti2.py \
 
 ---
 
+## Optical flow dataset and pretrained models
+This [Zenodo record](https://zenodo.org/records/24749338) accompanies the study Learning Optical Flow from Retinal Waves. The images.zip archive contains approximately 2 million frames (256 × 256 pixels) grouped into about 40,000 sequences of simulated wave activity in the developing retina. The pretrain.zip archive contains UFlow model checkpoints from different stages of self-supervised optical flow training on pairs of retinal-wave frames.
+
 ## Technical notes
 
 ### Checkpoint restore (TF 2.18 / Keras 3)
@@ -211,11 +214,12 @@ for the simulator and [Godfrey and Swindale (2007)](https://pmc.ncbi.nlm.nih.gov
 for the retinal wave model.
 
 ```bibtex
-@inproceedings{taha2026rewardflow,
-  title     = {Learning Optical Flow from Retinal Waves},
-  author    = {Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
-  booktitle = {Proceedings of Workshop on Unifying Representations in Neural Models (UniReps) at NeurIPS 2026},
-  year      = {2026}
+@inproceedings{Taha2026rwave,
+title={Learning Optical Flow from Retinal Waves},
+author={Taha, Mohammed and {{\"O}zer}, Mert and German, Alexander and Egger, Bernhard},
+booktitle={UniReps: 4th Edition of the Workshop on Unifying Representations in Neural Models},
+year={2026},
+url={https://openreview.net/forum?id=bKYl7QRdd2}
 }
 
 @inproceedings{jonschkowski2020matters,
