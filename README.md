@@ -2,7 +2,7 @@
 
 **Re**tinal **Wa**ves for Pre-Training Artificial Neural Networks Mimicking **R**eal Prenatal **D**evelopment in Optical **Flow**.
 
-This repository contains the code for our study of retinal-wave pre-training for optical flow.
+This repository contains the code for our study of retinal-wave pre-training for optical flow titled '[Learning Optical Flow from Retinal Waves](https://openreview.net/forum?id=bKYl7QRdd2)'.
 
 In Learning Optical Flow from Retinal Waves, we study whether simulated retinal activity helps a neural network learn to estimate motion. We generate retinal wave sequences and pre-train UFlow on pairs of frames without ground-truth flow. We evaluate the pre-trained model on MPI Sintel, FlyingChairs, and KITTI 2015 before fine-tuning. We then vary the amount of labeled data and compare fine-tuning with training from scratch. The pre-trained model captures some motion in natural videos before fine-tuning. Retinal-wave pre-training improves performance over training from scratch in several settings.
 
